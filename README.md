@@ -1,53 +1,82 @@
-## Hi there 👋
-I'm a dedicated software developer with a passion for building efficient and scalable web applications. Over the past 5 years, I've developed expertise in both frontend and backend technologies, including React, Angular, JavaScript, TypeScript, Node.js, MongoDB, Express.js, HTML, and CSS. My experience includes a diverse range of projects, from creating innovative solutions to delivering complex applications. I strive to build not only functional but also user-friendly applications that provide a seamless and intuitive experience.
+# Hi there 👋 I'm Poornima
 
-I am continuously learning and exploring new tools and technologies to enhance my skill set and stay ahead in the fast-evolving tech landscape.
+I'm a **Lead Software Engineer specializing in Generative AI**, with 6 years of experience building scalable, intelligent, and user-focused software applications.
 
-- 🔭 I’m currently working on React, Angular, nodeJS, ExpressJS
-- 🌱 I’m currently learning postgresql
-- 👯 I’m looking to collaborate on backend app
-- 📫 How to reach me: poornimapm1999@gmail.com
+My expertise spans **GenAI, Python, FastAPI, React, Angular, Node.js, and modern web technologies**, with a strong focus on designing AI-powered applications, backend services, APIs, and scalable frontend experiences.
 
+I've worked on a variety of **Generative AI and enterprise applications**, including AI agents, conversational applications, intelligent workflows, and full-stack solutions. I enjoy turning complex business problems into practical, reliable, and intuitive software solutions.
 
-# Education:
-B.E. - Electronics And Communication Engineering (2016-2020)
- 
-The National Institute of Engineering,Mysore
- 
-GPA - 8.8
- 
-## 🌐 Socials:
+I'm particularly interested in **Agentic AI, LLM applications, multi-agent systems, RAG, AI application architecture, and scalable GenAI platforms**. I continuously explore new technologies and engineering practices to build better AI-powered products.
+
+### 🚀 What I'm currently working with
+
+- 🤖 **Generative AI & Agentic AI**
+- 🐍 **Python & FastAPI**
+- ⚛️ **React & Angular**
+- 🟢 **Node.js & Express.js**
+- 💻 **JavaScript & TypeScript**
+- 🗄️ **MongoDB, MySQL & PostgreSQL**
+- 🔌 **REST APIs & Backend Architecture**
+- ☁️ **Cloud & AI application development**
+
+### 🌱 Currently Learning
+
+- Advanced **Generative AI & LLM architectures**
+- **Agentic AI & Multi-Agent Systems**
+- **RAG & Knowledge-based AI applications**
+- **PostgreSQL**
+- AI application architecture and production best practices
+
+### 🤝 Open to Collaborate On
+
+I'm interested in collaborating on **GenAI, Agentic AI, AI automation, full-stack applications, and developer-focused projects**.
+
+### 📫 Connect With Me
+
+- **Email:** poornimapm1999@gmail.com
+- **LinkedIn:** [Poornima P M](https://www.linkedin.com/in/poornima-p-m-274b82152/)
+
+---
+
+## 🎓 Education
+
+**B.E. – Electronics and Communication Engineering**  
+The National Institute of Engineering, Mysore  
+2016 – 2020 | **GPA: 8.8**
+
+---
+
+## 🌐 Socials
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/poornima-p-m-274b82152/)
- 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=plastic&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=plastic&logo=SASS&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-<!--
-**Version Control and Development tools used:**
-<p>
-<img alt="Git" src="https://img.shields.io/badge/Git-F05032?logo-git&logoColor-white&style=flat" />
-<img alt="GitHub"
-src="https://img.shields.io/badge/GitHub-181717?logo-github&logoColor-white&style=flat" />
-<img alt="Visual Studio" src="https://img.shields.io/badge/Visual Studio-5C2D91?logo-visual+studio&logoColor=white&style=flat" />
-<img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo-visual+studio+code&logoColor-white&style=flat"/>
-</p>
-**Operating System familiar with:**
-<p>
-<img alt="MacOS" src="https://img.shields.io/badge/MacOS-000000?logo-macos &logoColor-white&style=flat" />
-<img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor-white&style=flat" />
-</p>
--->
-<!--
-**poornimapm/poornimapm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on Angular
-- 🌱 I’m currently learning postgresql
-- 👯 I’m looking to collaborate on backend app
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: poornimapm199@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
 
+### 🤖 GenAI & AI
+![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=plastic&logo=fastapi&logoColor=white)
+
+### 🎨 Frontend
+![React](https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=plastic&logo=angular&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=plastic&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=plastic&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=plastic&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=plastic&logo=bootstrap&logoColor=white)
+
+### ⚙️ Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=plastic&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=plastic&logo=express&logoColor=white)
+
+### 🗄️ Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=plastic&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=plastic&logo=postgresql&logoColor=white)
+
+### 🛠️ Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=plastic&logo=npm&logoColor=white)
